@@ -1,5 +1,5 @@
 # Hey, I'm Shaka Senaji 👋
-Based in Nairobi, Kenya 🇰🇪
+Nairobi, Kenya 🇰🇪
 
 ### Technology Solutions Developer | Software Development | AI & Automation
 
